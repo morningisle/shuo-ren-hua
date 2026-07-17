@@ -55,7 +55,7 @@
 把仓库克隆到 Claude skills 目录：
 
 ```bash
-git clone <your-repo-url> ~/.claude/skills/说人话
+git clone https://github.com/morningisle/shuo-ren-hua.git ~/.claude/skills/说人话
 ```
 
 然后在 Claude Code 中直接说：
